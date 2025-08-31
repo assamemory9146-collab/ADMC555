@@ -1,0 +1,20 @@
+{
+  "history": [
+    {
+      "cmd": "admc_core.py sample hello test",
+      "timestamp": "2025-08-31T02:18:46.768382"
+    },
+    {
+      "cmd": "admc_core.py update",
+      "timestamp": "2025-08-31T02:18:46.828907"
+    },
+    {
+      "cmd": "admc_core.py sample hello test",
+      "timestamp": "2025-08-31T02:22:53.803302"
+    },
+    {
+      "cmd": "admc_core.py sample hello test",
+      "timestamp": "2025-08-31T02:23:57.744349"
+    }
+  ]
+}
